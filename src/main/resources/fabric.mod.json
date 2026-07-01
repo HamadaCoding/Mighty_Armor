@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "mighty-armor",
+	"version": "${version}",
+	"name": "Mighty Armor",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/mighty-armor/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"hamadamp4.mightyarmor.MightyArmor"
+		],
+		"client": [
+			"hamadamp4.mightyarmor.client.MightyArmorClient"
+		],
+		"fabric-datagen": [
+			"hamadamp4.mightyarmor.client.MightyArmorDataGenerator"
+		]
+	},
+	"mixins": [
+		"mighty-armor.mixins.json",
+		{
+			"config": "mighty-armor.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
